@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Yelp datasets are kept locally
+yelp_business.json
+yelp_checkin.json
+yelp_data.json
+yelp_photo.json
+yelp_review.json
+yelp_tip.json
+yelp_user.json
